@@ -1,0 +1,42 @@
+{
+  "name": "claude-code-performance-analyzer",
+  "version": "1.0.0",
+  "description": "专业的 Claude Code CLI 启动性能分析工具集",
+  "main": "claude-startup-profiler.js",
+  "scripts": {
+    "diagnose": "./quick-diagnose.sh",
+    "analyze": "./analyze-claude-startup.sh",
+    "analyze-bypass": "./analyze-bypass-mode.sh",
+    "monitor": "./monitor-claude-startup.sh",
+    "profile": "node claude-startup-profiler.js"
+  },
+  "keywords": [
+    "claude-code",
+    "performance",
+    "analyzer",
+    "profiler",
+    "optimization",
+    "cli-tools",
+    "anthropic",
+    "startup-time"
+  ],
+  "author": "Jacky Wang <wangjs.jacky@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wangjs-jacky/claude-code-performance-analyzer.git"
+  },
+  "bugs": {
+    "url": "https://github.com/wangjs-jacky/claude-code-performance-analyzer/issues"
+  },
+  "homepage": "https://github.com/wangjs-jacky/claude-code-performance-analyzer#readme",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "os": [
+    "darwin",
+    "linux"
+  ],
+  "dependencies": {},
+  "devDependencies": {}
+}
